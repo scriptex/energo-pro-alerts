@@ -26,11 +26,11 @@
 		"dev": "yarn playwright test --ui"
 	},
 	"dependencies": {
-		"@getbrevo/brevo": "6.2.0",
+		"@getbrevo/brevo": "6.5.0",
 		"@playwright/test": "1.66.1",
 		"cheerio": "1.2.0",
 		"dotenv": "18.0.10",
-		"html-minifier": "5.5.3"
+		"html-minifier": "5.6.1"
 	},
 	"devDependencies": {
 		"@types/html-minifier": "4.0.6",
